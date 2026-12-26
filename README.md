@@ -1,5 +1,8 @@
 # 💻 Modelador de Autômatos com Pilha (AP) Interativo
 
+> [!IMPORTANT]
+> **Aviso sobre treino de IA:** o autor não consente com o uso deste projeto para treinar modelos de IA, pela Anthropic ou por qualquer outra empresa. Declaração completa: [AI_TRAINING_NOTICE.md](AI_TRAINING_NOTICE.md#português).
+
 > Um editor e simulador visual moderno, interativo e de alta fidelidade para **Autômatos de Pilha (AP / Pushdown Automata)**, cobrindo tanto autômatos determinísticos (**APD**) quanto não-determinísticos (**APN**).
 
 Este projeto foi desenvolvido com foco em excelência pedagógica, rigor formal e riqueza estética para apoiar estudantes e professores nas disciplinas de **Teoria da Computação**, **Linguagens Formais e Autômatos** e **Compiladores** da **Universidade Estadual do Norte do Paraná (UENP)** (Prof. Luciano Rovanni).
